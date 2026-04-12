@@ -4,11 +4,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AkibWorks — We Build Digital Experiences That Drive Revenue</title>
+  <title>AkibWorks — High-Converting Websites for Service Businesses</title>
   <meta name="description"
-    content="AkibWorks is a premium digital agency crafting strategy-led design, development & branding for ambitious brands." />
-  <meta property="og:title" content="AkibWorks — Digital Experiences That Drive Revenue" />
-  <meta property="og:description" content="Strategy-led design, development & branding for ambitious brands." />
+    content="We design high-converting websites that help service businesses generate leads, increase conversions, and grow revenue." />
+  <meta property="og:title" content="AkibWorks — High-Converting Websites for Service Businesses" />
+  <meta property="og:description" content="We design high-converting websites that help service businesses generate leads, increase conversions, and grow revenue." />
   <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -20,25 +20,33 @@
 </head>
 
 <body>
+  <div class="noise"></div>
 
-  <!-- ======================== NAVBAR ======================== -->
+  <div class="page-transition">  <!-- ======================== NAVBAR ======================== -->
   <nav class="navbar" id="navbar">
     <div class="nav-wrap">
       <a href="#" class="nav-logo">
         <img src="assets/images/logo.png" alt="AkibWorks Logo" class="logo-img" />
         <span>AkibWorks</span>
       </a>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#work" class="nav-link">Work</a></li>
-        <li><a href="#services" class="nav-link">Services</a></li>
-        <li><a href="#process" class="nav-link">Process</a></li>
-        <li><a href="#about" class="nav-link">About</a></li>
-        <li><a href="#contact" class="nav-link nav-contact-link">Get In Touch</a></li>
-      </ul>
-      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
-        <span></span><span></span>
-      </button>
-    </div>
+        <div class="nav-links" id="navLinks">
+          <a href="#about" class="nav-link">About</a>
+          <a href="#services" class="nav-link">Services</a>
+          <a href="#work" class="nav-link">Work</a>
+          <a href="#pricing" class="nav-link">Pricing</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </div>
+        <div class="nav-acts">
+          <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+            <span class="theme-sun">☼</span>
+            <span class="theme-moon">☾</span>
+          </button>
+          <a href="#contact" class="btn-dark btn-cta-nav magnetic">Book a Call</a>
+          <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span>
+            <span></span>
+          </button>
+        </div>
   </nav>
 
   <!-- Mobile Menu -->
@@ -49,7 +57,7 @@
       <a href="#services" class="mob-link">Services</a>
       <a href="#process" class="mob-link">Process</a>
       <a href="#about" class="mob-link">About</a>
-      <a href="#contact" class="mob-link mob-cta">Get In Touch →</a>
+      <a href="#contact" class="mob-link mob-cta">Book a Free Call →</a>
     </nav>
   </div>
 
@@ -65,23 +73,22 @@
       <div class="hero-left">
         <div class="hero-tag" id="heroTag">
           <span class="hero-dot"></span>
-          <span>Available for 2026 projects</span>
+          <span>Available for new projects • Limited slots</span>
         </div>
         <h1 class="hero-h1" id="heroH1">
-          <span class="word-line" id="wl1">We Build</span>
-          <span class="word-line italic-line" id="wl2">Digital Experiences</span>
-          <span class="word-line" id="wl3">That Drive</span>
-          <span class="word-line accent-line" id="wl4">Revenue.</span>
+          <span class="word-line" id="wl1">We Build High-Converting Websites</span>
+          <span class="word-line italic-line" id="wl2">For Service Businesses</span>
+          <span class="word-line" id="wl3">That Drive <span class="accent-line">Revenue.</span></span>
         </h1>
         <div class="hero-bottom" id="heroBottom">
           <p class="hero-desc">
-            Strategy-led design, development &amp; branding<br>
-            for ambitious brands ready to lead.
+            We design conversion-focused websites that help you generate leads, increase sales, and grow faster.
           </p>
           <div class="hero-actions">
-            <a href="#contact" class="btn-dark magnetic">Start a Project</a>
-            <a href="#work" class="btn-line magnetic">View Work</a>
+            <a href="#contact" class="btn-dark magnetic">Book a Free Call</a>
+            <a href="#work" class="btn-line magnetic">Get Your Website Audit</a>
           </div>
+          <p class="hero-proof" style="margin-top: 1.5rem; font-size: 0.82rem; font-weight: 600; color: var(--gray-500);">Trusted by growing businesses • Results-driven approach</p>
         </div>
       </div>
 
@@ -90,8 +97,8 @@
         <div class="hero-panel">
           <!-- Big stat -->
           <div class="hpanel-stat">
-            <span class="hpanel-num">120<em>+</em></span>
-            <span class="hpanel-label">Projects Delivered Globally</span>
+            <span class="hpanel-num" data-count="10" data-suffix="+">0<em>+</em></span>
+            <span class="hpanel-label">Projects Delivered</span>
           </div>
           <!-- Divider -->
           <div class="hpanel-divider"></div>
@@ -113,7 +120,7 @@
               <span class="hpav hpav-2"></span>
               <span class="hpav hpav-3"></span>
             </div>
-            <span class="hpanel-trust-text">Trusted by 120+ brands worldwide</span>
+            <span class="hpanel-trust-text">Trusted by growing businesses</span>
           </div>
         </div>
         <!-- Year mark -->
@@ -145,22 +152,7 @@
     </div>
   </div>
 
-  <!-- ======================== CLIENT LOGOS ======================== -->
-  <section class="clients-section">
-    <div class="wide-wrap">
-      <div class="clients-inner">
-        <span class="clients-label">Trusted by industry leaders</span>
-        <div class="clients-logos">
-          <div class="client-logo">Reliance</div>
-          <div class="client-logo">Tata</div>
-          <div class="client-logo">Shopify</div>
-          <div class="client-logo">Google</div>
-          <div class="client-logo">Forbes</div>
-          <div class="client-logo">Amazon</div>
-        </div>
-      </div>
-    </div>
-  </section>
+
 
   <!-- ======================== INTRO STATEMENT ======================== -->
   <section class="intro-section" id="about">
@@ -178,12 +170,12 @@
         <div class="intro-right" data-reveal>
           <p class="intro-body">
             Every project we take on is treated as our own. We don't just
-            build websites — we build growth engines that work around the clock.
-            Our work is rooted in data, driven by craft, and measured by results.
+            build websites — we build growth engines that work around the clock.<br><br>
+            <strong style="color: var(--black);">Helped businesses increase conversions by up to 3x.</strong>
           </p>
           <div class="intro-stats">
             <div class="istat">
-              <span class="istat-num" data-count="120" data-suffix="+">0+</span>
+              <span class="istat-num" data-count="10" data-suffix="+">0+</span>
               <span class="istat-label">Projects Delivered</span>
             </div>
             <div class="istat">
@@ -210,56 +202,26 @@
       </div>
       <div class="services-list">
         <div class="svc-item" data-reveal>
-          <span class="svc-num">01</span>
+          <span class="svc-num">✦</span>
           <div class="svc-body">
-            <h3 class="svc-title">Web Design &amp; UI/UX</h3>
-            <p class="svc-desc">High-converting interfaces engineered for engagement. Purposefully designed to guide
-              users toward conversion.</p>
+            <h3 class="svc-title">Website Design</h3>
+            <p class="svc-desc">High-converting, premium bespoke websites that turn visitors into customers.</p>
           </div>
           <span class="svc-arrow">→</span>
         </div>
         <div class="svc-item" data-reveal>
-          <span class="svc-num">02</span>
+          <span class="svc-num">⚡</span>
           <div class="svc-body">
-            <h3 class="svc-title">Web Development</h3>
-            <p class="svc-desc">Blazing-fast, scalable websites built with modern stacks — React, Next.js, Node.js.
-              Performance is non-negotiable.</p>
+            <h3 class="svc-title">Landing Pages</h3>
+            <p class="svc-desc">Laser-focused, direct-response pages that drive immediate sales.</p>
           </div>
           <span class="svc-arrow">→</span>
         </div>
         <div class="svc-item" data-reveal>
-          <span class="svc-num">03</span>
+          <span class="svc-num">⚙️</span>
           <div class="svc-body">
-            <h3 class="svc-title">Brand Identity</h3>
-            <p class="svc-desc">From logo to brand system — identities that command premium positioning and build
-              instant recognition.</p>
-          </div>
-          <span class="svc-arrow">→</span>
-        </div>
-        <div class="svc-item" data-reveal>
-          <span class="svc-num">04</span>
-          <div class="svc-body">
-            <h3 class="svc-title">E-Commerce &amp; Shopify</h3>
-            <p class="svc-desc">Custom stores engineered to maximise AOV, reduce cart abandonment, and scale profitably.
-            </p>
-          </div>
-          <span class="svc-arrow">→</span>
-        </div>
-        <div class="svc-item" data-reveal>
-          <span class="svc-num">05</span>
-          <div class="svc-body">
-            <h3 class="svc-title">SEO &amp; Performance</h3>
-            <p class="svc-desc">Technical SEO, Core Web Vitals, and growth strategy to ensure your site ranks, loads
-              fast, and converts.</p>
-          </div>
-          <span class="svc-arrow">→</span>
-        </div>
-        <div class="svc-item" data-reveal>
-          <span class="svc-num">06</span>
-          <div class="svc-body">
-            <h3 class="svc-title">Digital Strategy</h3>
-            <p class="svc-desc">Data-driven roadmaps that align design, technology and business objectives for
-              sustainable growth.</p>
+            <h3 class="svc-title">Website Redesign</h3>
+            <p class="svc-desc">Transforming low-performing sites into modern, lead-generating machines.</p>
           </div>
           <span class="svc-arrow">→</span>
         </div>
@@ -291,7 +253,12 @@
             </div>
             <div class="m-body">
               <h3 class="m-title">ArborBrew</h3>
-              <p class="m-desc">A complete digital overhaul for a sustainable craft brewery, focusing on storytelling and seamless commerce.</p>
+              <div class="m-desc">
+                <strong>Client:</strong> Sustainable Craft Brewery<br>
+                <strong>Problem:</strong> Outdated digital presence<br>
+                <strong>Solution:</strong> Overhaul focusing on storytelling<br>
+                <strong>Result:</strong> Increased inquiries by 210%
+              </div>
               <div class="m-tags">
                 <span class="m-tag">Shopify</span>
                 <span class="m-tag">GSAP</span>
@@ -311,12 +278,17 @@
             </div>
             <div class="m-body">
               <h3 class="m-title">Aura</h3>
-              <p class="m-desc">Crafting a digital sanctuary for a premium concierge service with high-end minimal aesthetics.</p>
+              <div class="m-desc">
+                <strong>Client:</strong> Premium Concierge Service<br>
+                <strong>Problem:</strong> Clunky user experience<br>
+                <strong>Solution:</strong> Minimalist digital sanctuary<br>
+                <strong>Result:</strong> Improved engagement by 40%
+              </div>
               <div class="m-tags">
                 <span class="m-tag">UI/UX</span>
                 <span class="m-tag">React</span>
               </div>
-              <div class="m-cta-pill">View Project →</div>
+              <div class="m-cta-pill">View Case Study →</div>
             </div>
           </a>
         </div>
@@ -331,12 +303,17 @@
             </div>
             <div class="m-body">
               <h3 class="m-title">Fashion Aura</h3>
-              <p class="m-desc">Minimalist e-commerce architecture designed for high-end fashion contemporary aesthetics.</p>
+              <div class="m-desc">
+                <strong>Client:</strong> Global Fashion Powerhouse<br>
+                <strong>Problem:</strong> Low e-commerce conversions<br>
+                <strong>Solution:</strong> High-end headless architecture<br>
+                <strong>Result:</strong> Faster load time & increased sales
+              </div>
               <div class="m-tags">
                 <span class="m-tag">Next.js</span>
                 <span class="m-tag">E-Com</span>
               </div>
-              <div class="m-cta-pill">View Project →</div>
+              <div class="m-cta-pill">View Case Study →</div>
             </div>
           </a>
         </div>
@@ -351,7 +328,12 @@
             </div>
             <div class="m-body">
               <h3 class="m-title">Fashion Editorial</h3>
-              <p class="m-desc">Visual storytelling for a global fashion powerhouse, focusing on immersive interaction and high-speed delivery.</p>
+              <div class="m-desc">
+                <strong>Client:</strong> Digital Magazine<br>
+                <strong>Problem:</strong> Slow load times<br>
+                <strong>Solution:</strong> Immersive high-speed delivery<br>
+                <strong>Result:</strong> Award-winning performance
+              </div>
               <div class="m-tags">
                 <span class="m-tag">Vercel</span>
                 <span class="m-tag">Motion</span>
@@ -361,125 +343,7 @@
           </a>
         </div>
 
-        <!-- Project 5 -->
-        <div class="modular-item">
-          <a href="https://gymdeck.akibdemo.site" target="_blank" class="m-card">
-            <div class="m-img-wrap">
-              <span class="m-cat-tag">Health</span>
-              <img src="assets/images/gymdeck.png" alt="GymDeck" class="m-img" loading="lazy" />
-              <span class="m-kpi-pill m-kpi-teal">Top Tier</span>
-            </div>
-            <div class="m-body">
-              <h3 class="m-title">GymDeck</h3>
-              <p class="m-desc">Performance-driven digital platform for elite fitness coaching and data-led health tracking.</p>
-              <div class="m-tags">
-                <span class="m-tag">Fitness</span>
-                <span class="m-tag">App</span>
-              </div>
-              <div class="m-cta-pill">View Project →</div>
-            </div>
-          </a>
-        </div>
 
-        <!-- Project 6 -->
-        <div class="modular-item">
-          <a href="https://mcu.akibdemo.site" target="_blank" class="m-card">
-            <div class="m-img-wrap">
-              <span class="m-cat-tag">UI/UX</span>
-              <img src="assets/images/mcu.png" alt="MCU Explorer" class="m-img" loading="lazy" />
-              <span class="m-kpi-pill m-kpi-orange">Cinematic</span>
-            </div>
-            <div class="m-body">
-              <h3 class="m-title">MCU Explorer</h3>
-              <p class="m-desc">Interactive database exploration with a cinematic interface for entertainment enthusiasts.</p>
-              <div class="m-tags">
-                <span class="m-tag">API</span>
-                <span class="m-tag">Design</span>
-              </div>
-              <div class="m-cta-pill">View Project →</div>
-            </div>
-          </a>
-        </div>
-
-        <!-- Project 7 -->
-        <div class="modular-item">
-          <a href="https://multicomics.akibdemo.site" target="_blank" class="m-card">
-            <div class="m-img-wrap">
-              <span class="m-cat-tag">Publishing</span>
-              <img src="assets/images/comics.png" alt="MultiComics" class="m-img" loading="lazy" />
-              <span class="m-kpi-pill m-kpi-red">+300% Growth</span>
-            </div>
-            <div class="m-body">
-              <h3 class="m-title">MultiComics</h3>
-              <p class="m-desc">A next-gen reading experience for comic enthusiasts worldwide with optimized speed performance.</p>
-              <div class="m-tags">
-                <span class="m-tag">Growth</span>
-                <span class="m-tag">Comics</span>
-              </div>
-              <div class="m-cta-pill">View Project →</div>
-            </div>
-          </a>
-        </div>
-        
-        <!-- Project 8 -->
-        <div class="modular-item">
-          <a href="https://rails.akibdemo.site" target="_blank" class="m-card">
-            <div class="m-img-wrap">
-              <span class="m-cat-tag">Software</span>
-              <img src="assets/images/rails.png" alt="RailsApp" class="m-img" loading="lazy" />
-              <span class="m-kpi-pill m-kpi-teal">Reliable</span>
-            </div>
-            <div class="m-body">
-              <h3 class="m-title">RailsApp</h3>
-              <p class="m-desc">Scaling performance for modern enterprise applications with a focus on data integrity.</p>
-              <div class="m-tags">
-                <span class="m-tag">Ruby</span>
-                <span class="m-tag">SaaS</span>
-              </div>
-              <div class="m-cta-pill">View Project →</div>
-            </div>
-          </a>
-        </div>
-
-        <!-- Project 9 -->
-        <div class="modular-item">
-          <a href="https://rakib.akibdemo.site" target="_blank" class="m-card">
-            <div class="m-img-wrap">
-              <span class="m-cat-tag">Luxury</span>
-              <img src="assets/images/rakib.png" alt="Rakib Bespoke" class="m-img" loading="lazy" />
-              <span class="m-kpi-pill m-kpi-orange">Bespoke</span>
-            </div>
-            <div class="m-body">
-              <h3 class="m-title">Rakib Bespoke</h3>
-              <p class="m-desc">Tailoring digital presence for high-end boutique experiences and luxury artisan service.</p>
-              <div class="m-tags">
-                <span class="m-tag">Atelier</span>
-                <span class="m-tag">Boutique</span>
-              </div>
-              <div class="m-cta-pill">View Project →</div>
-            </div>
-          </a>
-        </div>
-
-        <!-- Project 10 -->
-        <div class="modular-item">
-          <a href="https://soccer.akibdemo.site" target="_blank" class="m-card">
-            <div class="m-img-wrap">
-              <span class="m-cat-tag">Sports</span>
-              <img src="assets/images/portfolio-1.png" alt="Soccer Pro" class="m-img" loading="lazy" />
-              <span class="m-kpi-pill m-kpi-teal">Live Data</span>
-            </div>
-            <div class="m-body">
-              <h3 class="m-title">Soccer Pro</h3>
-              <p class="m-desc">Revolutionising sports analytics with real-time data visualisations and performance tracking.</p>
-              <div class="m-tags">
-                <span class="m-tag">Analytics</span>
-                <span class="m-tag">Data</span>
-              </div>
-              <div class="m-cta-pill">View Project →</div>
-            </div>
-          </a>
-        </div>
 
       </div>
 
@@ -496,42 +360,26 @@
         <span class="label-tag">How We Work</span>
         <h2 class="sec-h2">A proven process,<br>every single time.</h2>
       </div>
-      <div class="process-cols">
+      <div class="process-cols process-cols-4">
         <div class="proc-step" data-reveal>
           <span class="proc-num">01</span>
-          <h3 class="proc-title">Discover</h3>
-          <p class="proc-body">Deep-dive into your brand, audience, and goals to uncover real opportunities and hidden
-            leverage points.</p>
+          <h3 class="proc-title">Strategy</h3>
+          <p class="proc-body">Data-driven roadmap aligning design, technology, and business growth objectives.</p>
         </div>
         <div class="proc-step" data-reveal>
           <span class="proc-num">02</span>
-          <h3 class="proc-title">Strategy</h3>
-          <p class="proc-body">Data-driven roadmap aligning design, technology, and business objectives for sustainable,
-            compounding growth.</p>
+          <h3 class="proc-title">Design</h3>
+          <p class="proc-body">Pixel-perfect interfaces that captivate users and reinforce your premium positioning.</p>
         </div>
         <div class="proc-step" data-reveal>
           <span class="proc-num">03</span>
-          <h3 class="proc-title">Design</h3>
-          <p class="proc-body">Pixel-perfect interfaces that captivate users and reinforce your brand's premium
-            positioning in the market.</p>
+          <h3 class="proc-title">Development</h3>
+          <p class="proc-body">Clean, performant code built on modern tech stacks for speed and scalability.</p>
         </div>
         <div class="proc-step" data-reveal>
           <span class="proc-num">04</span>
-          <h3 class="proc-title">Develop</h3>
-          <p class="proc-body">Clean, performant code built on modern tech stacks for speed, scale, and long-term
-            maintainability.</p>
-        </div>
-        <div class="proc-step" data-reveal>
-          <span class="proc-num">05</span>
           <h3 class="proc-title">Launch</h3>
-          <p class="proc-body">Flawless deployment with QA testing, performance optimisation, and real-time monitoring.
-          </p>
-        </div>
-        <div class="proc-step" data-reveal>
-          <span class="proc-num">06</span>
-          <h3 class="proc-title">Scale</h3>
-          <p class="proc-body">Ongoing optimisation, A/B testing, and growth strategies to continuously maximise your
-            ROI.</p>
+          <p class="proc-body">Flawless deployment with QA testing, leading directly into your growth phase.</p>
         </div>
       </div>
     </div>
@@ -551,8 +399,8 @@
           <div class="testi-author">
             <div class="testi-avatar av-a"></div>
             <div>
-              <strong>Sarah Mitchell</strong>
-              <span>CEO, Elevate Commerce</span>
+              <strong>Neha Singh</strong>
+              <span>Founder, Local Service Co.</span>
             </div>
           </div>
         </div>
@@ -562,8 +410,8 @@
           <div class="testi-author">
             <div class="testi-avatar av-b"></div>
             <div>
-              <strong>James Okafor</strong>
-              <span>Founder, NovaBrand Studio</span>
+              <strong>Rajat Sharma</strong>
+              <span>Director, Sharma Consultancies</span>
             </div>
           </div>
         </div>
@@ -573,25 +421,96 @@
           <div class="testi-author">
             <div class="testi-avatar av-c"></div>
             <div>
-              <strong>Priya Sharma</strong>
-              <span>Head of Digital, FinFlow</span>
+              <strong>Amit Kumar</strong>
+              <span>Owner, Elite Fitness</span>
             </div>
           </div>
         </div>
       </div>
     </div>
   </section>
+  <!-- ======================== PRICING ======================== -->
+  <section class="pricing-section" id="pricing">
+    <div class="wide-wrap">
+  
+      <div class="pricing-header" data-reveal>
+        <span class="label-tag">Pricing</span>
+        <h2 class="sec-h2">Simple pricing.<br>Powerful results.</h2>
+        <p class="header-sub">Choose a plan that fits your business stage. No hidden fees.</p>
+      </div>
+  
+      <div class="pricing-grid">
+  
+        <!-- Starter -->
+        <div class="price-card" data-reveal>
+          <h3 class="price-title">Starter</h3>
+          <p class="price-desc">Perfect for small businesses just getting started.<br><span style="color:var(--olive); font-weight:600; font-size:0.8rem; margin-top:6px; display:inline-block;">💬 Best for local businesses</span></p>
+          <div class="price-value">₹10,000<span>/project</span></div>
+  
+          <ul class="price-features">
+            <li>✔ 3–5 Page Website</li>
+            <li>✔ Mobile Responsive</li>
+            <li>✔ Basic SEO Setup</li>
+            <li>✔ Contact Form</li>
+            <li>✔ 7 Days Delivery</li>
+          </ul>
+  
+          <a href="#contact" class="btn-line magnetic">Get Started →</a>
+        </div>
+  
+        <!-- Growth (Recommended) -->
+        <div class="price-card featured" data-reveal>
+          <div class="price-badge">Most Popular</div>
+          <h3 class="price-title">Growth</h3>
+          <p class="price-desc">For businesses that want more leads & conversions.<br><span style="color:var(--red-acc); font-weight:700; font-size:0.8rem; margin-top:6px; display:inline-block;">🔥 Only 3 slots left this month</span></p>
+          <div class="price-value">₹25,000<span>/project</span></div>
+  
+          <ul class="price-features">
+            <li>✔ 5–10 Page Website</li>
+            <li>✔ Premium UI/UX Design</li>
+            <li>✔ Conversion Optimization</li>
+            <li>✔ Speed Optimization</li>
+            <li>✔ WhatsApp Integration</li>
+            <li>✔ 14 Days Delivery</li>
+          </ul>
+  
+          <a href="#contact" class="btn-dark magnetic" style="width: 100%; justify-content: center;">Start Growing →</a>
+        </div>
+  
+        <!-- Premium -->
+        <div class="price-card" data-reveal>
+          <h3 class="price-title">Premium</h3>
+          <p class="price-desc">High-end solution for serious brands.<br><span style="color:var(--gray-500); font-weight:600; font-size:0.8rem; margin-top:6px; display:inline-block;">⭐ Used by 20+ clients</span></p>
+          <div class="price-value">₹50,000+<span>/project</span></div>
+  
+          <ul class="price-features">
+            <li>✔ Custom Design + Branding</li>
+            <li>✔ Advanced Animations (GSAP)</li>
+            <li>✔ SEO + Performance Optimization</li>
+            <li>✔ E-Commerce / Custom Features</li>
+            <li>✔ Priority Support</li>
+            <li>✔ 21 Days Delivery</li>
+          </ul>
+  
+          <a href="#contact" class="btn-line magnetic">Book a Call →</a>
+        </div>
+  
+      </div>
+  
+    </div>
+  </section>
+
 
   <!-- ======================== CTA BANNER ======================== -->
   <section class="cta-banner">
     <div class="wide-wrap">
       <div class="cta-inner" data-reveal>
         <span class="label-tag label-light">Let's Work Together</span>
-        <h2 class="cta-h2">Ready to lead<br>digitally?</h2>
-        <p class="cta-sub">Join 120+ ambitious businesses that chose AkibWorks to lead their digital transformation.</p>
+        <h2 class="cta-h2">Let's build a website that<br>grows your business.</h2>
+        <p class="cta-sub">Join ambitious businesses that chose AkibWorks to lead their digital transformation.<br><strong style="color: var(--olive); font-weight: 700; margin-top: 8px; display: inline-block;">Limited slots available this month.</strong></p>
+        <p class="cta-price" style="margin-top: 1rem; font-weight: 700; color: rgba(0,0,0,0.6); display: inline-block; border-radius: 4px; font-size: 0.85rem;">Projects starting from ₹10,000+</p>
         <div class="cta-acts">
           <a href="#contact" class="btn-white magnetic">Book a Free Call</a>
-          <a href="#contact" class="btn-outline-white magnetic">Get a Proposal</a>
         </div>
       </div>
     </div>
@@ -645,7 +564,11 @@
               <textarea id="message" name="message" rows="4"
                 placeholder="Tell us about your project, goals, and budget…" required></textarea>
             </div>
-            <button type="submit" class="btn-dark btn-full magnetic" id="submitBtn">Send Message →</button>
+            <div style="display: flex; gap: 1rem; margin-top: 1rem;">
+              <button type="submit" class="btn-dark magnetic" id="submitBtn" style="flex: 1; justify-content: center;">Send Message →</button>
+              <a href="https://wa.me/1234567890" target="_blank" class="btn-line magnetic" style="border: 2px solid #22C55E; color: #22C55E; border-radius: 4px; padding: 14px 28px; justify-content: center; text-decoration: none;">WhatsApp Us</a>
+            </div>
+            <p class="form-note" style="margin-top: 1rem; font-size: 0.8rem; color: var(--gray-500); text-align: center;">No spam. Just a quick response within 24 hours.</p>
             <div class="form-success" id="formSuccess">
               ✓ Message sent! We'll be in touch within 24 hours.
             </div>
@@ -713,11 +636,13 @@
     </div>
   </footer>
 
+  </div> <!-- End page-transition -->
+
+
   <!-- Scripts -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
   <script src="script.js"></script>
 </body>
-
 </html>

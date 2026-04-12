@@ -229,3 +229,23 @@ window.addEventListener('resize', () => {
     }
   }, 200);
 });
+
+// ============================================================
+// 13. DARK MODE TOGGLE
+// ============================================================
+const themeToggle = $('#themeToggle');
+const body = document.body;
+
+// Check for saved preference
+const savedTheme = localStorage.getItem('theme');
+if (savedTheme === 'dark') {
+  body.classList.add('dark');
+}
+
+if (themeToggle) {
+  themeToggle.addEventListener('click', () => {
+    body.classList.toggle('dark');
+    const isDark = body.classList.contains('dark');
+    localStorage.setItem('theme', isDark ? 'dark' : 'light');
+  });
+}
